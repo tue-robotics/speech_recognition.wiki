@@ -1,10 +1,19 @@
-Linux Automatic Speech Recognition (LASeR) is a software package being developed by the TechUnited@Home team to provide to its robots with the ability to communicate with humans through the medium of speech. 
+**Linux Automatic Speech Recognition (LASeR)** is a software package being developed by the TechUnited@Home team to provide to its robots with the ability to communicate with humans through the medium of speech. 
 
 This wiki describes the complete architecture of LASeR along with the instructions on how one can build a customized speech recognition model and interface it with ROS.
 
 The current build of LASeR uses [Kaldi-ASR](http://kaldi-asr.org/) as its primary automatic speech recognition (ASR) library transitioning from [DragonFly](https://github.com/t4ngo/dragonfly) and [Julius](https://github.com/julius-speech/julius) which were used with the robots AMIGO and HERO respectively.
 
 # Contents
+<!--ts-->
+   * [Installation](#installation)
+      * [Recommended Installation](#recommended-installation)
+      * [Standalone Installation](#standalone-installation)
+      * [Isolated Installation](#isolated-installation)
+   * [Dependency](#dependency)
+<!--te-->
+
+
 # Installation
 This section describes the possible ways of installing LASeR and testing it with a simple isolated word recognition system.
 
