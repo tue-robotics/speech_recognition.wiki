@@ -4,7 +4,7 @@ This wiki describes the complete architecture of LASeR along with the instructio
 
 The current build of LASeR uses [Kaldi-ASR](http://kaldi-asr.org/) as its primary automatic speech recognition (ASR) library transitioning from [DragonFly](https://github.com/t4ngo/dragonfly) and [Julius](https://github.com/julius-speech/julius) which were used with the robots AMIGO and HERO respectively.
 
-At https://voice.mozilla.org/en/datasets, an open and publicly available dataset of voices is available for training purposes. 
+[Datasets](https://voice.mozilla.org/en/datasets) are open and publicly available datasets of voices for training purposes. 
 
 # Contents
 <!--ts-->
