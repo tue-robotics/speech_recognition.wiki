@@ -57,7 +57,7 @@ make
 
 After the installation, the example scripts should be in egs/
 
-More detailed information about the examples, included with the installation can be found on: [Examples](http://kaldi-asr.org/doc/examples.html).
+More detailed information about the [examples](http://kaldi-asr.org/doc/examples.html), included with the installation can be found on: [Tutorial](http://kaldi-asr.org/doc/tutorial_running.html).
 
 The procedure of building an exemplary project: [Digits](http://kaldi-asr.org/doc/kaldi_for_dummies.html#kaldi_for_dummies_project).
 
