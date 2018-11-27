@@ -38,8 +38,20 @@ sudo ./install.bash --complete
 This method installs LASeR in an isolated environment, not affecting the host computer's current environment.
 
 ### Prerequisites
-- Ubuntu 16.04
+- Ubuntu 16.04 LTS
 - ROS Kinetic
-- Docker
+- ```git``` 
 
 ### Procedure
+```
+cd
+git clone https://github.com/kaldi-asr/kaldi.git kaldi-trunk --origin golden
+cd kaldi-trunk/tools/
+make
+cd ../src
+./configure
+make
+```
+
+After the installation, the example scripts should be in egs/
+More detailed information about [Kaldi-ASR], tutorials and troubleshooting can be found on http://kaldi-asr.org/
