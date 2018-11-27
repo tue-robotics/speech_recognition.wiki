@@ -57,4 +57,4 @@ make
 
 After the installation, the example scripts should be in egs/
 
-More detailed information about [Kaldi-ASR], tutorials and troubleshooting can be found on http://kaldi-asr.org/
+More detailed information, tutorials, and troubleshooting can be found on [Kaldi-ASR](http://kaldi-asr.org/).
